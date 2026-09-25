@@ -1,0 +1,8 @@
+{
+  "significance_test": {
+    "t_stat": 4.627828968121283,
+    "p_value": 0.00982319780102519
+  },
+  "baseline_run": "baseline_model",
+  "final_run": "final_model"
+}
